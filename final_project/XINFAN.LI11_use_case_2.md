@@ -4,8 +4,7 @@
 **Student name:** XIN FAN LI  
 **Group:** GROUP 5  
 **Repository checkout commit:** `288d483034b9897e85aae54a9855254b2939a715`  
-**Final exam choice:** Individual presentation  
-**Report due:** December 16, 2026, at 6:30 p.m.
+**Final exam choice:** Presentation  
 
 ---
 
