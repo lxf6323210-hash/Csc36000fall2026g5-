@@ -3,7 +3,7 @@
 **Course:** CSC 36000  
 **Student name:** XIN FAN LI  
 **Group:** GROUP 5  
-**Repository checkout commit:** `288d483034b9897e85aae54a9855254b2939a715`
+**Repository checkout commit:** `288d483034b9897e85aae54a9855254b2939a715`**
 **Final Exam Choice:** Presentation
 ---
 
