@@ -1,0 +1,474 @@
+[
+  {
+    "directory": "00-baseline",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_retry": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n1": 45,
+      "completed": 60,
+      "owner_n2": 15,
+      "week06_view_mismatches": 56
+    },
+    "pending_requests": 0,
+    "fault_order": []
+  },
+  {
+    "directory": "01-network-split",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_retry": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n1": 45,
+      "completed": 60,
+      "owner_n2": 15,
+      "week06_view_mismatches": 56
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "network-split"
+    ]
+  },
+  {
+    "directory": "02-slow-documents",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_retry": 60,
+      "entered_queue": 116,
+      "peak_queue:all": 8,
+      "entered_attempt-timeout": 116,
+      "transport_attempts": 116,
+      "ai_worker_starts": 59,
+      "peak_ai_worker_active": 8,
+      "accepted_submissions": 59,
+      "ai_worker_completions": 59,
+      "owner_n1": 44,
+      "completed": 59,
+      "owner_n2": 15,
+      "week06_view_mismatches": 55,
+      "runner_rejections": 57,
+      "retries": 56,
+      "peak_waiting": 2,
+      "overloaded": 1
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "slow-documents"
+    ]
+  },
+  {
+    "directory": "03-duplicate-events",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_retry": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n1": 45,
+      "completed": 60,
+      "owner_n2": 15,
+      "week06_view_mismatches": 56
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "duplicate-events"
+    ]
+  },
+  {
+    "directory": "04-network-split-then-slow-documents",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_retry": 60,
+      "entered_queue": 97,
+      "peak_queue:all": 8,
+      "entered_attempt-timeout": 97,
+      "transport_attempts": 97,
+      "ai_worker_starts": 58,
+      "peak_ai_worker_active": 8,
+      "accepted_submissions": 58,
+      "ai_worker_completions": 58,
+      "owner_n1": 43,
+      "completed": 58,
+      "owner_n2": 15,
+      "week06_view_mismatches": 54,
+      "runner_rejections": 39,
+      "retries": 37,
+      "peak_waiting": 2,
+      "overloaded": 2
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "network-split",
+      "slow-documents"
+    ]
+  },
+  {
+    "directory": "05-network-split-then-duplicate-events",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_retry": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n1": 45,
+      "completed": 60,
+      "owner_n2": 15,
+      "week06_view_mismatches": 56
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "network-split",
+      "duplicate-events"
+    ]
+  },
+  {
+    "directory": "06-slow-documents-then-network-split",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_retry": 60,
+      "entered_queue": 116,
+      "peak_queue:all": 8,
+      "entered_attempt-timeout": 116,
+      "transport_attempts": 116,
+      "ai_worker_starts": 59,
+      "peak_ai_worker_active": 8,
+      "accepted_submissions": 59,
+      "ai_worker_completions": 59,
+      "owner_n1": 44,
+      "completed": 59,
+      "owner_n2": 15,
+      "week06_view_mismatches": 55,
+      "runner_rejections": 57,
+      "retries": 56,
+      "peak_waiting": 2,
+      "overloaded": 1
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "slow-documents",
+      "network-split"
+    ]
+  },
+  {
+    "directory": "07-slow-documents-then-duplicate-events",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_retry": 60,
+      "entered_queue": 116,
+      "peak_queue:all": 8,
+      "entered_attempt-timeout": 116,
+      "transport_attempts": 116,
+      "ai_worker_starts": 59,
+      "peak_ai_worker_active": 8,
+      "accepted_submissions": 59,
+      "ai_worker_completions": 59,
+      "owner_n1": 44,
+      "completed": 59,
+      "owner_n2": 15,
+      "week06_view_mismatches": 55,
+      "runner_rejections": 57,
+      "retries": 56,
+      "peak_waiting": 2,
+      "overloaded": 1
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "slow-documents",
+      "duplicate-events"
+    ]
+  },
+  {
+    "directory": "08-duplicate-events-then-network-split",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_retry": 60,
+      "entered_queue": 60,
+      "peak_queue:all": 2,
+      "entered_attempt-timeout": 60,
+      "transport_attempts": 60,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 2,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n1": 45,
+      "completed": 60,
+      "owner_n2": 15,
+      "week06_view_mismatches": 56
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "duplicate-events",
+      "network-split"
+    ]
+  },
+  {
+    "directory": "09-duplicate-events-then-slow-documents",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_retry": 60,
+      "entered_queue": 97,
+      "peak_queue:all": 8,
+      "entered_attempt-timeout": 97,
+      "transport_attempts": 97,
+      "ai_worker_starts": 58,
+      "peak_ai_worker_active": 8,
+      "accepted_submissions": 58,
+      "ai_worker_completions": 58,
+      "owner_n1": 43,
+      "completed": 58,
+      "owner_n2": 15,
+      "week06_view_mismatches": 54,
+      "runner_rejections": 39,
+      "retries": 37,
+      "peak_waiting": 2,
+      "overloaded": 2
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "duplicate-events",
+      "slow-documents"
+    ]
+  },
+  {
+    "directory": "10-network-split-then-slow-documents-then-duplicate-events",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_retry": 60,
+      "entered_queue": 97,
+      "peak_queue:all": 8,
+      "entered_attempt-timeout": 97,
+      "transport_attempts": 97,
+      "ai_worker_starts": 58,
+      "peak_ai_worker_active": 8,
+      "accepted_submissions": 58,
+      "ai_worker_completions": 58,
+      "owner_n1": 43,
+      "completed": 58,
+      "owner_n2": 15,
+      "week06_view_mismatches": 54,
+      "runner_rejections": 39,
+      "retries": 37,
+      "peak_waiting": 2,
+      "overloaded": 2
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "network-split",
+      "slow-documents",
+      "duplicate-events"
+    ]
+  },
+  {
+    "directory": "11-network-split-then-duplicate-events-then-slow-documents",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_retry": 60,
+      "entered_queue": 63,
+      "peak_queue:all": 7,
+      "entered_attempt-timeout": 63,
+      "transport_attempts": 63,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 7,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n1": 45,
+      "completed": 60,
+      "owner_n2": 15,
+      "week06_view_mismatches": 56,
+      "runner_rejections": 3,
+      "retries": 3
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "network-split",
+      "duplicate-events",
+      "slow-documents"
+    ]
+  },
+  {
+    "directory": "12-slow-documents-then-network-split-then-duplicate-events",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_retry": 60,
+      "entered_queue": 116,
+      "peak_queue:all": 8,
+      "entered_attempt-timeout": 116,
+      "transport_attempts": 116,
+      "ai_worker_starts": 59,
+      "peak_ai_worker_active": 8,
+      "accepted_submissions": 59,
+      "ai_worker_completions": 59,
+      "owner_n1": 44,
+      "completed": 59,
+      "owner_n2": 15,
+      "week06_view_mismatches": 55,
+      "runner_rejections": 57,
+      "retries": 56,
+      "peak_waiting": 2,
+      "overloaded": 1
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "slow-documents",
+      "network-split",
+      "duplicate-events"
+    ]
+  },
+  {
+    "directory": "13-slow-documents-then-duplicate-events-then-network-split",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_retry": 60,
+      "entered_queue": 116,
+      "peak_queue:all": 8,
+      "entered_attempt-timeout": 116,
+      "transport_attempts": 116,
+      "ai_worker_starts": 59,
+      "peak_ai_worker_active": 8,
+      "accepted_submissions": 59,
+      "ai_worker_completions": 59,
+      "owner_n1": 44,
+      "completed": 59,
+      "owner_n2": 15,
+      "week06_view_mismatches": 55,
+      "runner_rejections": 57,
+      "retries": 56,
+      "peak_waiting": 2,
+      "overloaded": 1
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "slow-documents",
+      "duplicate-events",
+      "network-split"
+    ]
+  },
+  {
+    "directory": "14-duplicate-events-then-network-split-then-slow-documents",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_retry": 60,
+      "entered_queue": 63,
+      "peak_queue:all": 7,
+      "entered_attempt-timeout": 63,
+      "transport_attempts": 63,
+      "ai_worker_starts": 60,
+      "peak_ai_worker_active": 7,
+      "accepted_submissions": 60,
+      "ai_worker_completions": 60,
+      "owner_n1": 45,
+      "completed": 60,
+      "owner_n2": 15,
+      "week06_view_mismatches": 56,
+      "runner_rejections": 3,
+      "retries": 3
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "duplicate-events",
+      "network-split",
+      "slow-documents"
+    ]
+  },
+  {
+    "directory": "15-duplicate-events-then-slow-documents-then-network-split",
+    "exploratory": false,
+    "counts": {
+      "offered": 60,
+      "submitted": 60,
+      "entered_deadline": 60,
+      "entered_retry": 60,
+      "entered_queue": 97,
+      "peak_queue:all": 8,
+      "entered_attempt-timeout": 97,
+      "transport_attempts": 97,
+      "ai_worker_starts": 58,
+      "peak_ai_worker_active": 8,
+      "accepted_submissions": 58,
+      "ai_worker_completions": 58,
+      "owner_n1": 43,
+      "completed": 58,
+      "owner_n2": 15,
+      "week06_view_mismatches": 54,
+      "runner_rejections": 39,
+      "retries": 37,
+      "peak_waiting": 2,
+      "overloaded": 2
+    },
+    "pending_requests": 0,
+    "fault_order": [
+      "duplicate-events",
+      "slow-documents",
+      "network-split"
+    ]
+  }
+]
