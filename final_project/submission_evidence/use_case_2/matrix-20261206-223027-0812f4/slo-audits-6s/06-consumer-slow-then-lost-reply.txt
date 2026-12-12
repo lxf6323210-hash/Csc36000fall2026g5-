@@ -1,0 +1,740 @@
+﻿{
+  "definition": {
+    "unit": "submission",
+    "within_seconds": 6.0,
+    "measure": "fresh",
+    "requirements": [
+      "write-ack",
+      "read-match",
+      "archive",
+      "memory"
+    ],
+    "window_seconds": 10.0,
+    "eligibility": "all offered identities; pending and rejected work included"
+  },
+  "overall": {
+    "eligible": 60,
+    "good": 25,
+    "bad": 35,
+    "unknown": 0,
+    "success_lower_percent": 41.666667,
+    "success_upper_percent": 41.666667,
+    "target_percent": 100.0,
+    "status": "breached",
+    "allowed_bad_events": 0.0,
+    "observed_bad_events": 35,
+    "remaining_budget": -35.0,
+    "burn_rate": null
+  },
+  "tenants": {
+    "alpha": {
+      "eligible": 50,
+      "good": 21,
+      "bad": 29,
+      "unknown": 0,
+      "success_lower_percent": 42.0,
+      "success_upper_percent": 42.0,
+      "target_percent": 100.0,
+      "status": "breached",
+      "allowed_bad_events": 0.0,
+      "observed_bad_events": 29,
+      "remaining_budget": -29.0,
+      "burn_rate": null
+    },
+    "beta": {
+      "eligible": 10,
+      "good": 4,
+      "bad": 6,
+      "unknown": 0,
+      "success_lower_percent": 40.0,
+      "success_upper_percent": 40.0,
+      "target_percent": 100.0,
+      "status": "breached",
+      "allowed_bad_events": 0.0,
+      "observed_bad_events": 6,
+      "remaining_budget": -6.0,
+      "burn_rate": null
+    }
+  },
+  "windows": [
+    {
+      "start": 0.0,
+      "eligible": 30,
+      "good": 23,
+      "bad": 7,
+      "unknown": 0,
+      "success_lower_percent": 76.666667,
+      "success_upper_percent": 76.666667,
+      "target_percent": 100.0,
+      "status": "breached",
+      "allowed_bad_events": 0.0,
+      "observed_bad_events": 7,
+      "remaining_budget": -7.0,
+      "burn_rate": null
+    },
+    {
+      "start": 10.0,
+      "eligible": 30,
+      "good": 2,
+      "bad": 28,
+      "unknown": 0,
+      "success_lower_percent": 6.666667,
+      "success_upper_percent": 6.666667,
+      "target_percent": 100.0,
+      "status": "breached",
+      "allowed_bad_events": 0.0,
+      "observed_bad_events": 28,
+      "remaining_budget": -28.0,
+      "burn_rate": null
+    }
+  ],
+  "assessments": [
+    {
+      "identity": "0",
+      "request": "case-2-0000-0",
+      "tenant": "alpha",
+      "arrived": 0.0,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "1",
+      "request": "case-2-0001-0",
+      "tenant": "alpha",
+      "arrived": 0.3333333333333333,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "2",
+      "request": "case-2-0002-0",
+      "tenant": "alpha",
+      "arrived": 0.6666666666666666,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "3",
+      "request": "case-2-0003-0",
+      "tenant": "alpha",
+      "arrived": 1.0,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "4",
+      "request": "case-2-0004-0",
+      "tenant": "beta",
+      "arrived": 1.3333333333333333,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "5",
+      "request": "case-2-0005-0",
+      "tenant": "alpha",
+      "arrived": 1.6666666666666667,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "6",
+      "request": "case-2-0006-0",
+      "tenant": "alpha",
+      "arrived": 2.0,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "7",
+      "request": "case-2-0007-0",
+      "tenant": "beta",
+      "arrived": 2.3333333333333335,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "8",
+      "request": "case-2-0008-0",
+      "tenant": "alpha",
+      "arrived": 2.6666666666666665,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "9",
+      "request": "case-2-0009-0",
+      "tenant": "alpha",
+      "arrived": 3.0,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "10",
+      "request": "case-2-0010-0",
+      "tenant": "alpha",
+      "arrived": 3.3333333333333335,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "11",
+      "request": "case-2-0011-0",
+      "tenant": "alpha",
+      "arrived": 3.6666666666666665,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "12",
+      "request": "case-2-0012-0",
+      "tenant": "alpha",
+      "arrived": 4.0,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "13",
+      "request": "case-2-0013-0",
+      "tenant": "alpha",
+      "arrived": 4.333333333333333,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "14",
+      "request": "case-2-0014-0",
+      "tenant": "alpha",
+      "arrived": 4.666666666666667,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "15",
+      "request": "case-2-0015-0",
+      "tenant": "alpha",
+      "arrived": 5.0,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "16",
+      "request": "case-2-0016-0",
+      "tenant": "alpha",
+      "arrived": 5.333333333333333,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "17",
+      "request": "case-2-0017-0",
+      "tenant": "alpha",
+      "arrived": 5.666666666666667,
+      "window_start": 0.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "18",
+      "request": "case-2-0018-0",
+      "tenant": "alpha",
+      "arrived": 6.0,
+      "window_start": 0.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "19",
+      "request": "case-2-0019-0",
+      "tenant": "alpha",
+      "arrived": 6.333333333333333,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "20",
+      "request": "case-2-0020-0",
+      "tenant": "alpha",
+      "arrived": 6.666666666666667,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "21",
+      "request": "case-2-0021-0",
+      "tenant": "alpha",
+      "arrived": 7.0,
+      "window_start": 0.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "22",
+      "request": "case-2-0022-0",
+      "tenant": "beta",
+      "arrived": 7.333333333333333,
+      "window_start": 0.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "23",
+      "request": "case-2-0023-0",
+      "tenant": "alpha",
+      "arrived": 7.666666666666667,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "24",
+      "request": "case-2-0024-0",
+      "tenant": "beta",
+      "arrived": 8.0,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "25",
+      "request": "case-2-0025-0",
+      "tenant": "alpha",
+      "arrived": 8.333333333333334,
+      "window_start": 0.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "26",
+      "request": "case-2-0026-0",
+      "tenant": "alpha",
+      "arrived": 8.666666666666666,
+      "window_start": 0.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "27",
+      "request": "case-2-0027-0",
+      "tenant": "alpha",
+      "arrived": 9.0,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "28",
+      "request": "case-2-0028-0",
+      "tenant": "alpha",
+      "arrived": 9.333333333333334,
+      "window_start": 0.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "29",
+      "request": "case-2-0029-0",
+      "tenant": "alpha",
+      "arrived": 9.666666666666666,
+      "window_start": 0.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "30",
+      "request": "case-2-0030-0",
+      "tenant": "beta",
+      "arrived": 10.0,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "31",
+      "request": "case-2-0031-0",
+      "tenant": "alpha",
+      "arrived": 10.333333333333334,
+      "window_start": 10.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "32",
+      "request": "case-2-0032-0",
+      "tenant": "beta",
+      "arrived": 10.666666666666666,
+      "window_start": 10.0,
+      "verdict": "good",
+      "reasons": []
+    },
+    {
+      "identity": "33",
+      "request": "case-2-0033-0",
+      "tenant": "alpha",
+      "arrived": 11.0,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "34",
+      "request": "case-2-0034-0",
+      "tenant": "alpha",
+      "arrived": 11.333333333333334,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "35",
+      "request": "case-2-0035-0",
+      "tenant": "alpha",
+      "arrived": 11.666666666666666,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "36",
+      "request": "case-2-0036-0",
+      "tenant": "alpha",
+      "arrived": 12.0,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "37",
+      "request": "case-2-0037-0",
+      "tenant": "alpha",
+      "arrived": 12.333333333333334,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "38",
+      "request": "case-2-0038-0",
+      "tenant": "alpha",
+      "arrived": 12.666666666666666,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "39",
+      "request": "case-2-0039-0",
+      "tenant": "beta",
+      "arrived": 13.0,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "40",
+      "request": "case-2-0040-0",
+      "tenant": "alpha",
+      "arrived": 13.333333333333334,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "41",
+      "request": "case-2-0041-0",
+      "tenant": "alpha",
+      "arrived": 13.666666666666666,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "42",
+      "request": "case-2-0042-0",
+      "tenant": "alpha",
+      "arrived": 14.0,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "43",
+      "request": "case-2-0043-0",
+      "tenant": "alpha",
+      "arrived": 14.333333333333334,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "44",
+      "request": "case-2-0044-0",
+      "tenant": "alpha",
+      "arrived": 14.666666666666666,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "45",
+      "request": "case-2-0045-0",
+      "tenant": "alpha",
+      "arrived": 15.0,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "46",
+      "request": "case-2-0046-0",
+      "tenant": "alpha",
+      "arrived": 15.333333333333334,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "47",
+      "request": "case-2-0047-0",
+      "tenant": "beta",
+      "arrived": 15.666666666666666,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "48",
+      "request": "case-2-0048-0",
+      "tenant": "alpha",
+      "arrived": 16.0,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "49",
+      "request": "case-2-0049-0",
+      "tenant": "alpha",
+      "arrived": 16.333333333333332,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "50",
+      "request": "case-2-0050-0",
+      "tenant": "alpha",
+      "arrived": 16.666666666666668,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "51",
+      "request": "case-2-0051-0",
+      "tenant": "alpha",
+      "arrived": 17.0,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "52",
+      "request": "case-2-0052-0",
+      "tenant": "alpha",
+      "arrived": 17.333333333333332,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "53",
+      "request": "case-2-0053-0",
+      "tenant": "beta",
+      "arrived": 17.666666666666668,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "54",
+      "request": "case-2-0054-0",
+      "tenant": "alpha",
+      "arrived": 18.0,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "55",
+      "request": "case-2-0055-0",
+      "tenant": "alpha",
+      "arrived": 18.333333333333332,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "56",
+      "request": "case-2-0056-0",
+      "tenant": "alpha",
+      "arrived": 18.666666666666668,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "57",
+      "request": "case-2-0057-0",
+      "tenant": "beta",
+      "arrived": 19.0,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "58",
+      "request": "case-2-0058-0",
+      "tenant": "alpha",
+      "arrived": 19.333333333333332,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    },
+    {
+      "identity": "59",
+      "request": "case-2-0059-0",
+      "tenant": "alpha",
+      "arrived": 19.666666666666668,
+      "window_start": 10.0,
+      "verdict": "bad",
+      "reasons": [
+        "archive not satisfied",
+        "memory not satisfied"
+      ]
+    }
+  ],
+  "limits": "Arrival-cohort windows from a finite simulation, not a production rolling alert. Requirements check observed storage/views, not AI correctness. Background delivery must occur within the same budget. Live memory/knowledge checks confirm a current key, not historical content correctness. Missing uninstrumented conditions are unknown."
+}
+

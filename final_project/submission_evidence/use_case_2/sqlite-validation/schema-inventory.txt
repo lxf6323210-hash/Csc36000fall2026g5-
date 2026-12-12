@@ -1,0 +1,408 @@
+
+===========================================================================
+RUN: run-20261203-194915-6aa47a
+DATABASE: state.sqlite3
+
+TABLE: changelog
+COLUMNS:
+  (0, 'id', 'INTEGER', 0, None, 1)
+  (1, 'reader', 'TEXT', 0, None, 0)
+  (2, 'state_key', 'TEXT', 0, None, 0)
+  (3, 'value', 'TEXT', 0, None, 0)
+ROW COUNT: 120
+CREATE SQL: CREATE TABLE changelog(id INTEGER PRIMARY KEY, reader TEXT, state_key TEXT, value TEXT)
+
+TABLE: cursors
+COLUMNS:
+  (0, 'reader', 'TEXT', 0, None, 1)
+  (1, 'partition_id', 'INTEGER', 0, None, 2)
+  (2, 'position', 'INTEGER', 0, None, 0)
+ROW COUNT: 9
+CREATE SQL: CREATE TABLE cursors(reader TEXT, partition_id INTEGER, position INTEGER,
+                                 PRIMARY KEY(reader, partition_id))
+
+TABLE: dead_letters
+COLUMNS:
+  (0, 'reader', 'TEXT', 0, None, 0)
+  (1, 'event_id', 'TEXT', 0, None, 0)
+  (2, 'reason', 'TEXT', 0, None, 0)
+  (3, 'body', 'TEXT', 0, None, 0)
+  (4, 'attempts', 'INTEGER', 0, None, 0)
+ROW COUNT: 0
+CREATE SQL: CREATE TABLE dead_letters(reader TEXT, event_id TEXT, reason TEXT, body TEXT, attempts INTEGER)
+
+TABLE: events
+COLUMNS:
+  (0, 'offset', 'INTEGER', 0, None, 1)
+  (1, 'partition_id', 'INTEGER', 1, None, 0)
+  (2, 'event_key', 'TEXT', 1, None, 0)
+  (3, 'appended', 'REAL', 1, None, 0)
+  (4, 'body', 'TEXT', 1, None, 0)
+ROW COUNT: 60
+CREATE SQL: CREATE TABLE events(offset INTEGER PRIMARY KEY AUTOINCREMENT, partition_id INTEGER NOT NULL,
+                                event_key TEXT NOT NULL, appended REAL NOT NULL, body TEXT NOT NULL)
+
+TABLE: inbox
+COLUMNS:
+  (0, 'reader', 'TEXT', 0, None, 1)
+  (1, 'event_id', 'TEXT', 0, None, 2)
+ROW COUNT: 0
+CREATE SQL: CREATE TABLE inbox(reader TEXT, event_id TEXT, PRIMARY KEY(reader, event_id))
+
+TABLE: outbox
+COLUMNS:
+  (0, 'event_id', 'TEXT', 0, None, 1)
+  (1, 'body', 'TEXT', 1, None, 0)
+  (2, 'sent', 'INTEGER', 1, '0', 0)
+ROW COUNT: 0
+CREATE SQL: CREATE TABLE outbox(event_id TEXT PRIMARY KEY, body TEXT NOT NULL, sent INTEGER NOT NULL DEFAULT 0)
+
+TABLE: requests
+COLUMNS:
+  (0, 'request_id', 'TEXT', 0, None, 1)
+  (1, 'result', 'TEXT', 1, None, 0)
+ROW COUNT: 60
+CREATE SQL: CREATE TABLE requests(request_id TEXT PRIMARY KEY, result TEXT NOT NULL)
+
+TABLE: sqlite_sequence
+COLUMNS:
+  (0, 'name', '', 0, None, 0)
+  (1, 'seq', '', 0, None, 0)
+ROW COUNT: 1
+CREATE SQL: CREATE TABLE sqlite_sequence(name,seq)
+
+TABLE: state
+COLUMNS:
+  (0, 'reader', 'TEXT', 0, None, 1)
+  (1, 'state_key', 'TEXT', 0, None, 2)
+  (2, 'value', 'TEXT', 0, None, 0)
+ROW COUNT: 68
+CREATE SQL: CREATE TABLE state(reader TEXT, state_key TEXT, value TEXT, PRIMARY KEY(reader, state_key))
+
+===========================================================================
+RUN: run-20261203-194915-6aa47a
+DATABASE: telemetry.sqlite3
+
+TABLE: events
+COLUMNS:
+  (0, 'record', 'TEXT', 1, None, 0)
+ROW COUNT: 1026
+CREATE SQL: CREATE TABLE events(record TEXT NOT NULL)
+
+TABLE: observations
+COLUMNS:
+  (0, 'record', 'TEXT', 1, None, 0)
+ROW COUNT: 60
+CREATE SQL: CREATE TABLE observations(record TEXT NOT NULL)
+
+TABLE: spans
+COLUMNS:
+  (0, 'record', 'TEXT', 1, None, 0)
+ROW COUNT: 1083
+CREATE SQL: CREATE TABLE spans(record TEXT NOT NULL)
+
+===========================================================================
+RUN: run-20261203-195053-f9bd20
+DATABASE: state.sqlite3
+
+TABLE: changelog
+COLUMNS:
+  (0, 'id', 'INTEGER', 0, None, 1)
+  (1, 'reader', 'TEXT', 0, None, 0)
+  (2, 'state_key', 'TEXT', 0, None, 0)
+  (3, 'value', 'TEXT', 0, None, 0)
+ROW COUNT: 0
+CREATE SQL: CREATE TABLE changelog(id INTEGER PRIMARY KEY, reader TEXT, state_key TEXT, value TEXT)
+
+TABLE: cursors
+COLUMNS:
+  (0, 'reader', 'TEXT', 0, None, 1)
+  (1, 'partition_id', 'INTEGER', 0, None, 2)
+  (2, 'position', 'INTEGER', 0, None, 0)
+ROW COUNT: 9
+CREATE SQL: CREATE TABLE cursors(reader TEXT, partition_id INTEGER, position INTEGER,
+                                 PRIMARY KEY(reader, partition_id))
+
+TABLE: dead_letters
+COLUMNS:
+  (0, 'reader', 'TEXT', 0, None, 0)
+  (1, 'event_id', 'TEXT', 0, None, 0)
+  (2, 'reason', 'TEXT', 0, None, 0)
+  (3, 'body', 'TEXT', 0, None, 0)
+  (4, 'attempts', 'INTEGER', 0, None, 0)
+ROW COUNT: 0
+CREATE SQL: CREATE TABLE dead_letters(reader TEXT, event_id TEXT, reason TEXT, body TEXT, attempts INTEGER)
+
+TABLE: events
+COLUMNS:
+  (0, 'offset', 'INTEGER', 0, None, 1)
+  (1, 'partition_id', 'INTEGER', 1, None, 0)
+  (2, 'event_key', 'TEXT', 1, None, 0)
+  (3, 'appended', 'REAL', 1, None, 0)
+  (4, 'body', 'TEXT', 1, None, 0)
+ROW COUNT: 60
+CREATE SQL: CREATE TABLE events(offset INTEGER PRIMARY KEY AUTOINCREMENT, partition_id INTEGER NOT NULL,
+                                event_key TEXT NOT NULL, appended REAL NOT NULL, body TEXT NOT NULL)
+
+TABLE: inbox
+COLUMNS:
+  (0, 'reader', 'TEXT', 0, None, 1)
+  (1, 'event_id', 'TEXT', 0, None, 2)
+ROW COUNT: 0
+CREATE SQL: CREATE TABLE inbox(reader TEXT, event_id TEXT, PRIMARY KEY(reader, event_id))
+
+TABLE: outbox
+COLUMNS:
+  (0, 'event_id', 'TEXT', 0, None, 1)
+  (1, 'body', 'TEXT', 1, None, 0)
+  (2, 'sent', 'INTEGER', 1, '0', 0)
+ROW COUNT: 0
+CREATE SQL: CREATE TABLE outbox(event_id TEXT PRIMARY KEY, body TEXT NOT NULL, sent INTEGER NOT NULL DEFAULT 0)
+
+TABLE: requests
+COLUMNS:
+  (0, 'request_id', 'TEXT', 0, None, 1)
+  (1, 'result', 'TEXT', 1, None, 0)
+ROW COUNT: 60
+CREATE SQL: CREATE TABLE requests(request_id TEXT PRIMARY KEY, result TEXT NOT NULL)
+
+TABLE: sqlite_sequence
+COLUMNS:
+  (0, 'name', '', 0, None, 0)
+  (1, 'seq', '', 0, None, 0)
+ROW COUNT: 1
+CREATE SQL: CREATE TABLE sqlite_sequence(name,seq)
+
+TABLE: state
+COLUMNS:
+  (0, 'reader', 'TEXT', 0, None, 1)
+  (1, 'state_key', 'TEXT', 0, None, 2)
+  (2, 'value', 'TEXT', 0, None, 0)
+ROW COUNT: 54
+CREATE SQL: CREATE TABLE state(reader TEXT, state_key TEXT, value TEXT, PRIMARY KEY(reader, state_key))
+
+===========================================================================
+RUN: run-20261203-195053-f9bd20
+DATABASE: telemetry.sqlite3
+
+TABLE: events
+COLUMNS:
+  (0, 'record', 'TEXT', 1, None, 0)
+ROW COUNT: 1026
+CREATE SQL: CREATE TABLE events(record TEXT NOT NULL)
+
+TABLE: observations
+COLUMNS:
+  (0, 'record', 'TEXT', 1, None, 0)
+ROW COUNT: 60
+CREATE SQL: CREATE TABLE observations(record TEXT NOT NULL)
+
+TABLE: spans
+COLUMNS:
+  (0, 'record', 'TEXT', 1, None, 0)
+ROW COUNT: 1083
+CREATE SQL: CREATE TABLE spans(record TEXT NOT NULL)
+
+===========================================================================
+RUN: run-20261203-200253-93a6da
+DATABASE: state.sqlite3
+
+TABLE: changelog
+COLUMNS:
+  (0, 'id', 'INTEGER', 0, None, 1)
+  (1, 'reader', 'TEXT', 0, None, 0)
+  (2, 'state_key', 'TEXT', 0, None, 0)
+  (3, 'value', 'TEXT', 0, None, 0)
+ROW COUNT: 0
+CREATE SQL: CREATE TABLE changelog(id INTEGER PRIMARY KEY, reader TEXT, state_key TEXT, value TEXT)
+
+TABLE: cursors
+COLUMNS:
+  (0, 'reader', 'TEXT', 0, None, 1)
+  (1, 'partition_id', 'INTEGER', 0, None, 2)
+  (2, 'position', 'INTEGER', 0, None, 0)
+ROW COUNT: 9
+CREATE SQL: CREATE TABLE cursors(reader TEXT, partition_id INTEGER, position INTEGER,
+                                 PRIMARY KEY(reader, partition_id))
+
+TABLE: dead_letters
+COLUMNS:
+  (0, 'reader', 'TEXT', 0, None, 0)
+  (1, 'event_id', 'TEXT', 0, None, 0)
+  (2, 'reason', 'TEXT', 0, None, 0)
+  (3, 'body', 'TEXT', 0, None, 0)
+  (4, 'attempts', 'INTEGER', 0, None, 0)
+ROW COUNT: 0
+CREATE SQL: CREATE TABLE dead_letters(reader TEXT, event_id TEXT, reason TEXT, body TEXT, attempts INTEGER)
+
+TABLE: events
+COLUMNS:
+  (0, 'offset', 'INTEGER', 0, None, 1)
+  (1, 'partition_id', 'INTEGER', 1, None, 0)
+  (2, 'event_key', 'TEXT', 1, None, 0)
+  (3, 'appended', 'REAL', 1, None, 0)
+  (4, 'body', 'TEXT', 1, None, 0)
+ROW COUNT: 60
+CREATE SQL: CREATE TABLE events(offset INTEGER PRIMARY KEY AUTOINCREMENT, partition_id INTEGER NOT NULL,
+                                event_key TEXT NOT NULL, appended REAL NOT NULL, body TEXT NOT NULL)
+
+TABLE: inbox
+COLUMNS:
+  (0, 'reader', 'TEXT', 0, None, 1)
+  (1, 'event_id', 'TEXT', 0, None, 2)
+ROW COUNT: 0
+CREATE SQL: CREATE TABLE inbox(reader TEXT, event_id TEXT, PRIMARY KEY(reader, event_id))
+
+TABLE: outbox
+COLUMNS:
+  (0, 'event_id', 'TEXT', 0, None, 1)
+  (1, 'body', 'TEXT', 1, None, 0)
+  (2, 'sent', 'INTEGER', 1, '0', 0)
+ROW COUNT: 0
+CREATE SQL: CREATE TABLE outbox(event_id TEXT PRIMARY KEY, body TEXT NOT NULL, sent INTEGER NOT NULL DEFAULT 0)
+
+TABLE: requests
+COLUMNS:
+  (0, 'request_id', 'TEXT', 0, None, 1)
+  (1, 'result', 'TEXT', 1, None, 0)
+ROW COUNT: 60
+CREATE SQL: CREATE TABLE requests(request_id TEXT PRIMARY KEY, result TEXT NOT NULL)
+
+TABLE: sqlite_sequence
+COLUMNS:
+  (0, 'name', '', 0, None, 0)
+  (1, 'seq', '', 0, None, 0)
+ROW COUNT: 1
+CREATE SQL: CREATE TABLE sqlite_sequence(name,seq)
+
+TABLE: state
+COLUMNS:
+  (0, 'reader', 'TEXT', 0, None, 1)
+  (1, 'state_key', 'TEXT', 0, None, 2)
+  (2, 'value', 'TEXT', 0, None, 0)
+ROW COUNT: 68
+CREATE SQL: CREATE TABLE state(reader TEXT, state_key TEXT, value TEXT, PRIMARY KEY(reader, state_key))
+
+===========================================================================
+RUN: run-20261203-200253-93a6da
+DATABASE: telemetry.sqlite3
+
+TABLE: events
+COLUMNS:
+  (0, 'record', 'TEXT', 1, None, 0)
+ROW COUNT: 1026
+CREATE SQL: CREATE TABLE events(record TEXT NOT NULL)
+
+TABLE: observations
+COLUMNS:
+  (0, 'record', 'TEXT', 1, None, 0)
+ROW COUNT: 60
+CREATE SQL: CREATE TABLE observations(record TEXT NOT NULL)
+
+TABLE: spans
+COLUMNS:
+  (0, 'record', 'TEXT', 1, None, 0)
+ROW COUNT: 1083
+CREATE SQL: CREATE TABLE spans(record TEXT NOT NULL)
+
+===========================================================================
+RUN: run-20261203-201505-4676fb
+DATABASE: state.sqlite3
+
+TABLE: changelog
+COLUMNS:
+  (0, 'id', 'INTEGER', 0, None, 1)
+  (1, 'reader', 'TEXT', 0, None, 0)
+  (2, 'state_key', 'TEXT', 0, None, 0)
+  (3, 'value', 'TEXT', 0, None, 0)
+ROW COUNT: 120
+CREATE SQL: CREATE TABLE changelog(id INTEGER PRIMARY KEY, reader TEXT, state_key TEXT, value TEXT)
+
+TABLE: cursors
+COLUMNS:
+  (0, 'reader', 'TEXT', 0, None, 1)
+  (1, 'partition_id', 'INTEGER', 0, None, 2)
+  (2, 'position', 'INTEGER', 0, None, 0)
+ROW COUNT: 9
+CREATE SQL: CREATE TABLE cursors(reader TEXT, partition_id INTEGER, position INTEGER,
+                                 PRIMARY KEY(reader, partition_id))
+
+TABLE: dead_letters
+COLUMNS:
+  (0, 'reader', 'TEXT', 0, None, 0)
+  (1, 'event_id', 'TEXT', 0, None, 0)
+  (2, 'reason', 'TEXT', 0, None, 0)
+  (3, 'body', 'TEXT', 0, None, 0)
+  (4, 'attempts', 'INTEGER', 0, None, 0)
+ROW COUNT: 0
+CREATE SQL: CREATE TABLE dead_letters(reader TEXT, event_id TEXT, reason TEXT, body TEXT, attempts INTEGER)
+
+TABLE: events
+COLUMNS:
+  (0, 'offset', 'INTEGER', 0, None, 1)
+  (1, 'partition_id', 'INTEGER', 1, None, 0)
+  (2, 'event_key', 'TEXT', 1, None, 0)
+  (3, 'appended', 'REAL', 1, None, 0)
+  (4, 'body', 'TEXT', 1, None, 0)
+ROW COUNT: 60
+CREATE SQL: CREATE TABLE events(offset INTEGER PRIMARY KEY AUTOINCREMENT, partition_id INTEGER NOT NULL,
+                                event_key TEXT NOT NULL, appended REAL NOT NULL, body TEXT NOT NULL)
+
+TABLE: inbox
+COLUMNS:
+  (0, 'reader', 'TEXT', 0, None, 1)
+  (1, 'event_id', 'TEXT', 0, None, 2)
+ROW COUNT: 0
+CREATE SQL: CREATE TABLE inbox(reader TEXT, event_id TEXT, PRIMARY KEY(reader, event_id))
+
+TABLE: outbox
+COLUMNS:
+  (0, 'event_id', 'TEXT', 0, None, 1)
+  (1, 'body', 'TEXT', 1, None, 0)
+  (2, 'sent', 'INTEGER', 1, '0', 0)
+ROW COUNT: 0
+CREATE SQL: CREATE TABLE outbox(event_id TEXT PRIMARY KEY, body TEXT NOT NULL, sent INTEGER NOT NULL DEFAULT 0)
+
+TABLE: requests
+COLUMNS:
+  (0, 'request_id', 'TEXT', 0, None, 1)
+  (1, 'result', 'TEXT', 1, None, 0)
+ROW COUNT: 60
+CREATE SQL: CREATE TABLE requests(request_id TEXT PRIMARY KEY, result TEXT NOT NULL)
+
+TABLE: sqlite_sequence
+COLUMNS:
+  (0, 'name', '', 0, None, 0)
+  (1, 'seq', '', 0, None, 0)
+ROW COUNT: 1
+CREATE SQL: CREATE TABLE sqlite_sequence(name,seq)
+
+TABLE: state
+COLUMNS:
+  (0, 'reader', 'TEXT', 0, None, 1)
+  (1, 'state_key', 'TEXT', 0, None, 2)
+  (2, 'value', 'TEXT', 0, None, 0)
+ROW COUNT: 68
+CREATE SQL: CREATE TABLE state(reader TEXT, state_key TEXT, value TEXT, PRIMARY KEY(reader, state_key))
+
+===========================================================================
+RUN: run-20261203-201505-4676fb
+DATABASE: telemetry.sqlite3
+
+TABLE: events
+COLUMNS:
+  (0, 'record', 'TEXT', 1, None, 0)
+ROW COUNT: 1026
+CREATE SQL: CREATE TABLE events(record TEXT NOT NULL)
+
+TABLE: observations
+COLUMNS:
+  (0, 'record', 'TEXT', 1, None, 0)
+ROW COUNT: 60
+CREATE SQL: CREATE TABLE observations(record TEXT NOT NULL)
+
+TABLE: spans
+COLUMNS:
+  (0, 'record', 'TEXT', 1, None, 0)
+ROW COUNT: 1083
+CREATE SQL: CREATE TABLE spans(record TEXT NOT NULL)
