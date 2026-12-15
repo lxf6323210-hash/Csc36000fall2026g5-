@@ -5,9 +5,7 @@
 - Student name: Arsenii Chan
 - Group: Group 5
 - Repository checkout commit: `288d483034b9897e85aae54a9855254b2939a715` (clean supplied checkout; all 331 saved run configurations record this commit and `"exploratory": false`)
-- Final exam choice: Individual presentation
-
-Presentations will be recorded for later evaluation.
+- Final exam choice: Multiple-choice quiz
 
 All times in this report are simulated seconds from the lab, not measurements of a real service. Every link opens a file or folder under `submission_evidence/use_case_3/`. I call a submission **fresh** when its status is `completed`, `write_acknowledged` is true, and it finished within 15 s, counted from `observations.jsonl`.
 
