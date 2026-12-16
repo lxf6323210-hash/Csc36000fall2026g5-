@@ -1,0 +1,177 @@
+{
+  "active_ai_worker_calls_at_stop": 0,
+  "case": 4,
+  "counts": {
+    "accepted_submissions": 60,
+    "ai_worker_completions": 60,
+    "ai_worker_starts": 60,
+    "completed": 60,
+    "offered": 60,
+    "owner_n0": 23,
+    "owner_n1": 14,
+    "owner_n2": 23,
+    "peak_ai_worker_active": 2,
+    "submitted": 60,
+    "transport_attempts": 60
+  },
+  "exploratory": false,
+  "fault_order": [
+    "broker-outage",
+    "consumer-loss"
+  ],
+  "latency": {
+    "note": "Caller outcomes, including failures; pending work is reported separately.",
+    "p50": 0.532168,
+    "p95": 0.650701,
+    "samples": 60,
+    "unit": "simulated seconds"
+  },
+  "messaging": {
+    "counters": {
+      "archive_updates": 14,
+      "deliveries": 42,
+      "peak_outbox": 0,
+      "peak_retained": 14,
+      "processed": 28,
+      "published": 14,
+      "records_removed": 0,
+      "unpublished_events": 46
+    },
+    "cursors": [
+      {
+        "partition": 0,
+        "position": 12,
+        "reader": "archive"
+      },
+      {
+        "partition": 1,
+        "position": 13,
+        "reader": "archive"
+      },
+      {
+        "partition": 2,
+        "position": 14,
+        "reader": "archive"
+      },
+      {
+        "partition": 0,
+        "position": 12,
+        "reader": "execution"
+      },
+      {
+        "partition": 1,
+        "position": 13,
+        "reader": "execution"
+      },
+      {
+        "partition": 2,
+        "position": 14,
+        "reader": "execution"
+      },
+      {
+        "partition": 0,
+        "position": 12,
+        "reader": "metrics"
+      },
+      {
+        "partition": 1,
+        "position": 13,
+        "reader": "metrics"
+      },
+      {
+        "partition": 2,
+        "position": 14,
+        "reader": "metrics"
+      }
+    ],
+    "duplicate_usage_charges": 0,
+    "outbox_pending": 0,
+    "reader_lag": [
+      {
+        "partition": 0,
+        "pending_records": 0,
+        "reader": "archive"
+      },
+      {
+        "partition": 1,
+        "pending_records": 0,
+        "reader": "archive"
+      },
+      {
+        "partition": 2,
+        "pending_records": 0,
+        "reader": "archive"
+      },
+      {
+        "partition": 0,
+        "pending_records": 0,
+        "reader": "metrics"
+      },
+      {
+        "partition": 1,
+        "pending_records": 0,
+        "reader": "metrics"
+      },
+      {
+        "partition": 2,
+        "pending_records": 0,
+        "reader": "metrics"
+      },
+      {
+        "partition": 0,
+        "pending_records": 0,
+        "reader": "execution"
+      },
+      {
+        "partition": 1,
+        "pending_records": 0,
+        "reader": "execution"
+      },
+      {
+        "partition": 2,
+        "pending_records": 0,
+        "reader": "execution"
+      }
+    ],
+    "retained_events": 14,
+    "state": {
+      "archive": {},
+      "metrics": {}
+    },
+    "stored_results": 60,
+    "usage_charges": 0
+  },
+  "mitigation_order": [],
+  "pending_requests": 0,
+  "simulated_seconds": 80.0,
+  "tenant_counts": {
+    "alpha": {
+      "completed": 50,
+      "offered": 50
+    },
+    "beta": {
+      "completed": 10,
+      "offered": 10
+    }
+  },
+  "title": "AI document analysis",
+  "week06": {
+    "keys": {
+      "n0": 60,
+      "n1": 60,
+      "n2": 60
+    },
+    "leaders": {
+      "n0": "n2",
+      "n1": "n2",
+      "n2": "n2"
+    },
+    "operations": 120,
+    "rpc_count": 586,
+    "shared_labels": {
+      "n0": {},
+      "n1": {},
+      "n2": {}
+    }
+  }
+}
